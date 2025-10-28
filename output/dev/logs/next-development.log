@@ -1,0 +1,98 @@
+[00:00:00.744] Server  LOG     
+[00:00:00.744] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:00.745] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:00.745] Server  LOG        	- include was updated to add 'output\dev/types/**/*.ts'
+[00:00:00.745] Server  LOG        	- include was updated to add 'output\dev/types/**/*.ts'
+[00:00:00.745] Server  LOG     
+[00:00:00.894] Server  LOG      ✓ Ready in 573ms
+[00:00:00.896] Server  WARN     ⚠ Cross origin request detected from 198.18.5.213 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:03.959] Server  LOG      ○ Compiling / ...
+[00:00:06.246] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.458] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:06.458] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:06.458] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://198.18.5.213:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://198.18.5.213:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1761637329239}
+[00:04:48.567] Server  LOG      ✓ Compiled in 184ms
+[00:04:51.156] Server  LOG      ✓ Compiled in 81ms
+[00:05:02.415] Server  LOG      ✓ Compiled in 80ms
+[00:05:02.519] Browser ERROR   ./components/hero.tsx:141:5
+Parsing ecmascript source code failed
+  139 |       </div>
+  140 |     </div>
+> 141 |     </section >
+      |     ^
+  142 |   )
+  143 | }
+  144 |
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./components/hero.tsx
+    ./app/page.tsx
+[00:05:02.519] Browser ERROR   ./components/hero.tsx:141:6
+Parsing ecmascript source code failed
+  139 |       </div>
+  140 |     </div>
+> 141 |     </section >
+      |      ^^^^^^^^^^
+  142 |   )
+  143 | }
+  144 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/hero.tsx
+    ./app/page.tsx
+[00:05:32.709] Server  LOG      ✓ Compiled in 128ms
+[00:05:32.815] Browser ERROR   ./components/hero.tsx:134:5
+Parsing ecmascript source code failed
+  132 |       </div>
+  133 |     </div>
+> 134 |     </section >
+      |     ^
+  135 |   )
+  136 | }
+  137 |
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./components/hero.tsx
+    ./app/page.tsx
+[00:05:32.815] Browser ERROR   ./components/hero.tsx:134:6
+Parsing ecmascript source code failed
+  132 |       </div>
+  133 |     </div>
+> 134 |     </section >
+      |      ^^^^^^^^^^
+  135 |   )
+  136 | }
+  137 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/hero.tsx
+    ./app/page.tsx
+[00:06:11.065] Server  LOG      ✓ Compiled in 69ms
+[00:06:21.797] Server  LOG      ✓ Compiled in 80ms
+[00:09:16.800] Server  LOG      ✓ Compiled in 69ms
+[00:10:37.109] Server  LOG      ✓ Compiled in 103ms
+[00:10:50.989] Server  LOG      ✓ Compiled in 81ms
+[00:11:47.183] Server  LOG      ✓ Compiled in 77ms
+[00:14:19.334] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.337] Server  ERROR    ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.339] Server  ERROR    ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.346] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.348] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.355] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.357] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.363] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
+[00:14:19.365] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'E:\5_Work Datas\20251028_Oleh_portfolio\app'
