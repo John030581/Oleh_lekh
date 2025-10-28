@@ -6,35 +6,35 @@ export function Resume() {
     {
       year: "2018 - 2022",
       title: "Bachelor of Computer Science",
-      institution: "University of Technology",
+      institution: "Mariupol University",
       description: "Specialized in distributed systems and cryptography",
     },
-    {
-      year: "2022 - 2023",
-      title: "Blockchain Development Bootcamp",
-      institution: "ConsenSys Academy",
-      description: "Advanced smart contract development and security",
-    },
+    // {
+    //   year: "2022 - 2023",
+    //   title: "Blockchain Development Bootcamp",
+    //   institution: "ConsenSys Academy",
+    //   description: "Advanced smart contract development and security",
+    // },
   ]
 
   const experience = [
     {
-      year: "2023 - Present",
+      year: "2024 - Present",
       title: "Senior Blockchain Developer",
-      company: "DeFi Protocol Inc.",
-      description: "Leading development of DeFi protocols, smart contract auditing, and Web3 integration",
+      company: "Fiverr.",
+      description: "Built DEXs, DeFi platforms, and launchpads across Solana, Sui, and Sonic; engineered a multi-chain bridge connecting major EVM networks; and created trading bots and on-chain gaming apps that drive engagement and interoperability.",
     },
     {
-      year: "2021 - 2023",
+      year: "2022 - 2024",
+      title: "Cryptocurrency and Defi Specialist",
+      company: "Digisol Tech",
+      description: "Worked on a broad range of DeFi projects—including yield farming, Olympus DAO forks, NFT staking, and Tomb Finance–based systems—developing 10+ custom smart contracts, 100+ tokens and NFT collections, and implementing smart contract integrations, frontends, and SDKs across Solana and multiple EVM networks.",
+    },
+    {
+      year: "2020 - 2022",
       title: "Blockchain Developer",
-      company: "Web3 Solutions",
-      description: "Developed NFT marketplaces and DAO governance systems",
-    },
-    {
-      year: "2019 - 2021",
-      title: "Junior Developer",
-      company: "Tech Startup",
-      description: "Full-stack development with focus on blockchain integration",
+      company: "Freelancer",
+      description: "Worked alongside senior engineers to develop, test, and deploy Solidity smart contracts using Truffle and Ganache, built TypeScript libraries for on-chain data integration via Etherscan, Coingecko, and Harmony APIs, developed React-based dashboards with real-time data visualization, led blockchain consulting for an exchange and yield farming platform on Tron, maintained a Parity Ethereum node with secure oracle data handling, and designed and deployed enterprise-grade smart contracts aligned with complex business requirements.",
     },
   ]
 

@@ -165,7 +165,7 @@ function Navigation() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "text-xl font-bold text-primary",
-                        children: "Portfolio"
+                        children: "Oleh lekh"
                     }, void 0, false, {
                         fileName: "[project]/components/navigation.tsx",
                         lineNumber: 49,
@@ -325,7 +325,7 @@ function Hero() {
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto text-pretty",
+                    className: "text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto text-pretty text-center",
                     children: "From DeFi protocols to NFT platforms and cross-chain bridges, I help startups and businesses build blockchain products that scale and perform. Whether you need a custom smart contract, a DApp frontend, or a complete Web3 ecosystem, I deliver end-to-end blockchain solutions — fast, secure, and production-ready."
                 }, void 0, false, {
                     fileName: "[project]/components/hero.tsx",
@@ -342,6 +342,20 @@ function Hero() {
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "/Olehlekh.pdf",
                                 download: "Olehlekh.pdf",
+                                onClick: async (e)=>{
+                                    // Use fetch+blob to ensure download works consistently
+                                    e.preventDefault();
+                                    const res = await fetch("/Olehlekh.pdf");
+                                    const blob = await res.blob();
+                                    const url = URL.createObjectURL(blob);
+                                    const a = document.createElement("a");
+                                    a.href = url;
+                                    a.download = "Olehlekh.pdf";
+                                    document.body.appendChild(a);
+                                    a.click();
+                                    a.remove();
+                                    URL.revokeObjectURL(url);
+                                },
                                 children: "Download CV"
                             }, void 0, false, {
                                 fileName: "[project]/components/hero.tsx",
@@ -351,7 +365,7 @@ function Hero() {
                         }, void 0, false, {
                             fileName: "[project]/components/hero.tsx",
                             lineNumber: 58,
-                            columnNumber: 11
+                            columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
                             size: "lg",
@@ -366,7 +380,7 @@ function Hero() {
                             children: "About Me"
                         }, void 0, false, {
                             fileName: "[project]/components/hero.tsx",
-                            lineNumber: 67,
+                            lineNumber: 84,
                             columnNumber: 11
                         }, this)
                     ]
@@ -384,24 +398,24 @@ function Hero() {
                             className: "transition-all duration-300 hover:scale-110 hover:text-primary hover:bg-primary/10",
                             asChild: true,
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "https://t.me/yourusername",
+                                href: "https://t.me/STE31STE",
                                 target: "_blank",
                                 rel: "noopener noreferrer",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$send$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Send$3e$__["Send"], {
                                     className: "h-6 w-6"
                                 }, void 0, false, {
                                     fileName: "[project]/components/hero.tsx",
-                                    lineNumber: 87,
+                                    lineNumber: 104,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/hero.tsx",
-                                lineNumber: 86,
+                                lineNumber: 103,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/hero.tsx",
-                            lineNumber: 80,
+                            lineNumber: 97,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
@@ -410,30 +424,30 @@ function Hero() {
                             className: "transition-all duration-300 hover:scale-110 hover:text-primary hover:bg-primary/10",
                             asChild: true,
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "https://wa.me/1234567890",
+                                href: "https://wa.me/380685578670",
                                 target: "_blank",
                                 rel: "noopener noreferrer",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
                                     className: "h-6 w-6"
                                 }, void 0, false, {
                                     fileName: "[project]/components/hero.tsx",
-                                    lineNumber: 97,
+                                    lineNumber: 114,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/hero.tsx",
-                                lineNumber: 96,
+                                lineNumber: 113,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/hero.tsx",
-                            lineNumber: 90,
+                            lineNumber: 107,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/hero.tsx",
-                    lineNumber: 79,
+                    lineNumber: 96,
                     columnNumber: 9
                 }, this)
             ]
@@ -588,7 +602,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/card.tsx [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/button.tsx [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/external-link.js [app-client] (ecmascript) <export default as ExternalLink>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$github$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Github$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/github.js [app-client] (ecmascript) <export default as Github>");
 ;
 var _s = __turbopack_context__.k.signature();
 "use client";
@@ -609,7 +622,8 @@ function Projects() {
                 "Ethers.js",
                 "Hardhat"
             ],
-            image: "/defi-protocol-dashboard.png"
+            image: "/defi-protocol-dashboard.png",
+            link: "https://sturdy.finance/"
         },
         {
             title: "NFT Marketplace",
@@ -620,7 +634,8 @@ function Projects() {
                 "IPFS",
                 "The Graph"
             ],
-            image: "/nft-marketplace-interface.png"
+            image: "/nft-marketplace-interface.png",
+            link: "https://www.bigtime.gg/"
         },
         {
             title: "DAO Governance Platform",
@@ -631,7 +646,8 @@ function Projects() {
                 "Snapshot",
                 "Aragon"
             ],
-            image: "/dao-governance-dashboard.png"
+            image: "/dao-governance-dashboard.png",
+            link: "https://synapseprotocol.com/"
         },
         {
             title: "Cross-Chain Bridge",
@@ -642,7 +658,8 @@ function Projects() {
                 "Web3.js",
                 "Chainlink"
             ],
-            image: "/blockchain-bridge-interface.png"
+            image: "/blockchain-bridge-interface.png",
+            link: "https://honkbridge.io/"
         },
         {
             title: "Token Staking Platform",
@@ -653,7 +670,8 @@ function Projects() {
                 "Wagmi",
                 "RainbowKit"
             ],
-            image: "/crypto-staking-platform.png"
+            image: "/crypto-staking-platform.png",
+            link: "https://stake.flaze.org/"
         },
         {
             title: "Decentralized Exchange",
@@ -664,7 +682,49 @@ function Projects() {
                 "Uniswap V3",
                 "Subgraph"
             ],
-            image: "/decentralized-exchange-interface.png"
+            image: "/decentralized-exchange-interface.png",
+            link: "http://honkswap.io/"
+        },
+        {
+            title: "Raydium launchpad",
+            description: "Solana-based launchpad leveraging Raydium for token launches, IDO management, vesting schedules, and automated liquidity provisioning.",
+            tech: [
+                "Solana",
+                "Rust (Anchor)",
+                "React",
+                "Raydium SDK",
+                "TypeScript"
+            ],
+            image: "/launchpad-image.png",
+            link: "https://onlyhonk.fun/"
+        },
+        {
+            title: "Presale",
+            description: "Token presale platform for running and managing private/public sales with whitelist controls, vesting schedules, KYC integration, and real-time analytics.",
+            tech: [
+                "Solana",
+                "Rust (Anchor)",
+                "React",
+                "Raydium SDK",
+                "TypeScript",
+                "Solana Web3.js"
+            ],
+            image: "/presale.png",
+            link: "https://aidevagent.xyz/"
+        },
+        {
+            title: "Trading bot",
+            description: "Automated trading bot for executing trades on decentralized exchanges with advanced strategies and risk management.",
+            tech: [
+                "TypeScript",
+                "Node.js",
+                "Solana Web3.js",
+                "ccxt",
+                "WebSockets",
+                "Docker"
+            ],
+            image: "/bot-site.png",
+            link: "https://www.maestrobots.com/"
         }
     ];
     const displayedProjects = showAll ? projects : projects.slice(0, 3);
@@ -685,20 +745,20 @@ function Projects() {
                                 children: "Projects"
                             }, void 0, false, {
                                 fileName: "[project]/components/projects.tsx",
-                                lineNumber: 63,
+                                lineNumber: 93,
                                 columnNumber: 16
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/projects.tsx",
-                        lineNumber: 62,
+                        lineNumber: 92,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "w-20 h-1 bg-primary mx-auto mb-12"
                     }, void 0, false, {
                         fileName: "[project]/components/projects.tsx",
-                        lineNumber: 65,
+                        lineNumber: 95,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -714,12 +774,12 @@ function Projects() {
                                             className: "w-full h-full object-cover transition-transform duration-300 hover:scale-110"
                                         }, void 0, false, {
                                             fileName: "[project]/components/projects.tsx",
-                                            lineNumber: 74,
+                                            lineNumber: 104,
                                             columnNumber: 19
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/projects.tsx",
-                                        lineNumber: 73,
+                                        lineNumber: 103,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -730,7 +790,7 @@ function Projects() {
                                                 children: project.title
                                             }, void 0, false, {
                                                 fileName: "[project]/components/projects.tsx",
-                                                lineNumber: 81,
+                                                lineNumber: 111,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -738,7 +798,7 @@ function Projects() {
                                                 children: project.description
                                             }, void 0, false, {
                                                 fileName: "[project]/components/projects.tsx",
-                                                lineNumber: 82,
+                                                lineNumber: 112,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -748,75 +808,56 @@ function Projects() {
                                                         children: tech
                                                     }, i, false, {
                                                         fileName: "[project]/components/projects.tsx",
-                                                        lineNumber: 85,
+                                                        lineNumber: 115,
                                                         columnNumber: 23
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/components/projects.tsx",
-                                                lineNumber: 83,
+                                                lineNumber: 113,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "flex gap-2",
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                        size: "sm",
-                                                        variant: "outline",
-                                                        className: "flex-1 transition-all duration-300 hover:scale-105 hover:bg-primary hover:text-primary-foreground bg-transparent",
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$github$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Github$3e$__["Github"], {
-                                                                className: "h-4 w-4 mr-2"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/projects.tsx",
-                                                                lineNumber: 96,
-                                                                columnNumber: 23
-                                                            }, this),
-                                                            "Code"
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/components/projects.tsx",
-                                                        lineNumber: 91,
-                                                        columnNumber: 21
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                        size: "sm",
-                                                        className: "flex-1 transition-all duration-300 hover:scale-105",
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__["ExternalLink"], {
-                                                                className: "h-4 w-4 mr-2"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/projects.tsx",
-                                                                lineNumber: 100,
-                                                                columnNumber: 23
-                                                            }, this),
-                                                            "Demo"
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/components/projects.tsx",
-                                                        lineNumber: 99,
-                                                        columnNumber: 21
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    href: project.link || "#",
+                                                    target: "_blank",
+                                                    rel: "noopener noreferrer",
+                                                    className: "flex-1 inline-flex items-center justify-center px-3 py-2 text-sm rounded-md transition-all duration-300 bg-primary text-primary-foreground hover:scale-105 hover:bg-primary/90",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__["ExternalLink"], {
+                                                            className: "h-4 w-4 mr-2"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/projects.tsx",
+                                                            lineNumber: 135,
+                                                            columnNumber: 23
+                                                        }, this),
+                                                        "Demo"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/components/projects.tsx",
+                                                    lineNumber: 129,
+                                                    columnNumber: 21
+                                                }, this)
+                                            }, void 0, false, {
                                                 fileName: "[project]/components/projects.tsx",
-                                                lineNumber: 90,
+                                                lineNumber: 120,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/projects.tsx",
-                                        lineNumber: 80,
+                                        lineNumber: 110,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, index, true, {
                                 fileName: "[project]/components/projects.tsx",
-                                lineNumber: 69,
+                                lineNumber: 99,
                                 columnNumber: 15
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/components/projects.tsx",
-                        lineNumber: 67,
+                        lineNumber: 97,
                         columnNumber: 11
                     }, this),
                     projects.length > 3 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -828,28 +869,28 @@ function Projects() {
                             children: showAll ? "Show Less" : "Show More Projects"
                         }, void 0, false, {
                             fileName: "[project]/components/projects.tsx",
-                            lineNumber: 111,
+                            lineNumber: 146,
                             columnNumber: 15
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/projects.tsx",
-                        lineNumber: 110,
+                        lineNumber: 145,
                         columnNumber: 13
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/projects.tsx",
-                lineNumber: 61,
+                lineNumber: 91,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/projects.tsx",
-            lineNumber: 60,
+            lineNumber: 90,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/projects.tsx",
-        lineNumber: 59,
+        lineNumber: 89,
         columnNumber: 5
     }, this);
 }

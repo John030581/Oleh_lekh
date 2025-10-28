@@ -50,20 +50,37 @@ export function Hero() {
             <span className="animate-pulse ml-1">|</span>
           </div>
         </div>
-        <p className="text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto text-pretty">
+        <p className="text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto text-pretty text-center">
           From DeFi protocols to NFT platforms and cross-chain bridges, I help startups and businesses build blockchain products that scale and perform.
           Whether you need a custom smart contract, a DApp frontend, or a complete Web3 ecosystem, I deliver end-to-end blockchain solutions — fast, secure, and production-ready.
         </p>
         <div className="flex gap-4 justify-center mb-8">
-          <Button
+            <Button
             size="lg"
             className="transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/50"
             asChild
-          >
-            <a href="/Olehlekh.pdf" download="Olehlekh.pdf">
+            >
+            <a
+              href="/Olehlekh.pdf"
+              download="Olehlekh.pdf"
+              onClick={async (e) => {
+              // Use fetch+blob to ensure download works consistently
+              e.preventDefault()
+              const res = await fetch("/Olehlekh.pdf")
+              const blob = await res.blob()
+              const url = URL.createObjectURL(blob)
+              const a = document.createElement("a")
+              a.href = url
+              a.download = "Olehlekh.pdf"
+              document.body.appendChild(a)
+              a.click()
+              a.remove()
+              URL.revokeObjectURL(url)
+              }}
+            >
               Download CV
             </a>
-          </Button>
+            </Button>
           <Button
             size="lg"
             variant="outline"
@@ -83,7 +100,7 @@ export function Hero() {
             className="transition-all duration-300 hover:scale-110 hover:text-primary hover:bg-primary/10"
             asChild
           >
-            <a href="https://t.me/yourusername" target="_blank" rel="noopener noreferrer">
+            <a href="https://t.me/STE31STE" target="_blank" rel="noopener noreferrer">
               <Send className="h-6 w-6" />
             </a>
           </Button>
@@ -93,7 +110,7 @@ export function Hero() {
             className="transition-all duration-300 hover:scale-110 hover:text-primary hover:bg-primary/10"
             asChild
           >
-            <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/380685578670" target="_blank" rel="noopener noreferrer">
               <MessageCircle className="h-6 w-6" />
             </a>
           </Button>

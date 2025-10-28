@@ -29,7 +29,7 @@ export function Contact() {
                   className="transition-all duration-300 hover:scale-105 hover:bg-primary hover:text-primary-foreground bg-transparent"
                   asChild
                 >
-                  <a href="tel:+1234567890">+1 (234) 567-890</a>
+                  <a href="tel:+1234567890">+38(068) 557-8670</a>
                 </Button>
               </div>
             </Card>
@@ -46,8 +46,8 @@ export function Contact() {
                   className="transition-all duration-300 hover:scale-105 hover:bg-accent hover:text-accent-foreground bg-transparent"
                   asChild
                 >
-                  <a href="https://t.me/yourusername" target="_blank" rel="noopener noreferrer">
-                    @yourusername
+                  <a href="https://t.me/STE31STE" target="_blank" rel="noopener noreferrer">
+                    @ZzZ
                   </a>
                 </Button>
               </div>
@@ -56,7 +56,7 @@ export function Contact() {
 
           <div className="mt-12 text-center">
             <p className="text-muted-foreground">
-              © 2025 Blockchain Developer Portfolio. Built with Next.js and Tailwind CSS.
+              <>© {new Date().getFullYear()} Oleh Lekh. All rights reserved.</>
             </p>
           </div>
         </div>

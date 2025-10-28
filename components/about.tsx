@@ -33,7 +33,7 @@ export function About() {
             <div className="relative">
               <div className="w-64 h-64 mx-auto rounded-full bg-gradient-to-br from-primary to-accent p-1 animate-float">
                 <div className="w-full h-full rounded-full bg-card flex items-center justify-center">
-                  <img src="/professional-developer-portrait.png" alt="Profile" className="w-56 h-56 rounded-full object-cover" />
+                  <img src="/oleh.png" alt="Profile" className="w-56 h-56 rounded-full object-cover" />
                 </div>
               </div>
             </div>

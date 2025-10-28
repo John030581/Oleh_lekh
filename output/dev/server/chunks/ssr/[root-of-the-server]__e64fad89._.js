@@ -274,7 +274,7 @@ function About() {
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "w-full h-full rounded-full bg-card flex items-center justify-center",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                            src: "/professional-developer-portrait.png",
+                                            src: "/oleh.png",
                                             alt: "Profile",
                                             className: "w-56 h-56 rounded-full object-cover"
                                         }, void 0, false, {
@@ -411,34 +411,28 @@ function Resume() {
         {
             year: "2018 - 2022",
             title: "Bachelor of Computer Science",
-            institution: "University of Technology",
+            institution: "Mariupol University",
             description: "Specialized in distributed systems and cryptography"
-        },
-        {
-            year: "2022 - 2023",
-            title: "Blockchain Development Bootcamp",
-            institution: "ConsenSys Academy",
-            description: "Advanced smart contract development and security"
         }
     ];
     const experience = [
         {
-            year: "2023 - Present",
+            year: "2024 - Present",
             title: "Senior Blockchain Developer",
-            company: "DeFi Protocol Inc.",
-            description: "Leading development of DeFi protocols, smart contract auditing, and Web3 integration"
+            company: "Fiverr.",
+            description: "Built DEXs, DeFi platforms, and launchpads across Solana, Sui, and Sonic; engineered a multi-chain bridge connecting major EVM networks; and created trading bots and on-chain gaming apps that drive engagement and interoperability."
         },
         {
-            year: "2021 - 2023",
+            year: "2022 - 2024",
+            title: "Cryptocurrency and Defi Specialist",
+            company: "Digisol Tech",
+            description: "Worked on a broad range of DeFi projects—including yield farming, Olympus DAO forks, NFT staking, and Tomb Finance–based systems—developing 10+ custom smart contracts, 100+ tokens and NFT collections, and implementing smart contract integrations, frontends, and SDKs across Solana and multiple EVM networks."
+        },
+        {
+            year: "2020 - 2022",
             title: "Blockchain Developer",
-            company: "Web3 Solutions",
-            description: "Developed NFT marketplaces and DAO governance systems"
-        },
-        {
-            year: "2019 - 2021",
-            title: "Junior Developer",
-            company: "Tech Startup",
-            description: "Full-stack development with focus on blockchain integration"
+            company: "Freelancer",
+            description: "Worked alongside senior engineers to develop, test, and deploy Solidity smart contracts using Truffle and Ganache, built TypeScript libraries for on-chain data integration via Etherscan, Coingecko, and Harmony APIs, developed React-based dashboards with real-time data visualization, led blockchain consulting for an exchange and yield farming platform on Tron, maintained a Parity Ethereum node with secure oracle data handling, and designed and deployed enterprise-grade smart contracts aligned with complex business requirements."
         }
     ];
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -858,7 +852,7 @@ function Contact() {
                                             asChild: true,
                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                 href: "tel:+1234567890",
-                                                children: "+1 (234) 567-890"
+                                                children: "+38(068) 557-8670"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/contact.tsx",
                                                 lineNumber: 32,
@@ -920,10 +914,10 @@ function Contact() {
                                             className: "transition-all duration-300 hover:scale-105 hover:bg-accent hover:text-accent-foreground bg-transparent",
                                             asChild: true,
                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                href: "https://t.me/yourusername",
+                                                href: "https://t.me/STE31STE",
                                                 target: "_blank",
                                                 rel: "noopener noreferrer",
-                                                children: "@yourusername"
+                                                children: "@ZzZ"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/contact.tsx",
                                                 lineNumber: 49,
@@ -955,7 +949,13 @@ function Contact() {
                         className: "mt-12 text-center",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             className: "text-muted-foreground",
-                            children: "© 2025 Blockchain Developer Portfolio. Built with Next.js and Tailwind CSS."
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
+                                children: [
+                                    "© ",
+                                    new Date().getFullYear(),
+                                    " Oleh Lekh. All rights reserved."
+                                ]
+                            }, void 0, true)
                         }, void 0, false, {
                             fileName: "[project]/components/contact.tsx",
                             lineNumber: 58,
